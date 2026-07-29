@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-stripe-skills",
+  "description": "Single-plugin marketplace distributing stripe-suite, a code-forward Stripe integration skill set for Claude Code.",
+  "owner": {
+    "name": "Florkin",
+    "url": "https://github.com/Florkin"
+  },
+  "plugins": [
+    {
+      "name": "stripe-suite",
+      "description": "Six code-forward Claude Code skills for integrating Stripe: a routing entry point plus Payments, Billing, Webhooks, Connect and Terminal. SDK-neutral and framework-neutral, pinned to API version 2026-06-24.dahlia.",
+      "source": "./",
+      "category": "development",
+      "homepage": "https://github.com/Florkin/claude-stripe-skills"
+    }
+  ]
+}
